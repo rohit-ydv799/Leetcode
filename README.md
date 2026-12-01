@@ -5,11 +5,13 @@
 |  |
 | ------- |
 | [0058-length-of-last-word](https://github.com/rohit-ydv799/Leetcode/tree/master/0058-length-of-last-word) |
+| [0242-valid-anagram](https://github.com/rohit-ydv799/Leetcode/tree/master/0242-valid-anagram) |
 | [3913-sort-vowels-by-frequency](https://github.com/rohit-ydv799/Leetcode/tree/master/3913-sort-vowels-by-frequency) |
 ## Sorting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/rohit-ydv799/Leetcode/tree/master/0169-majority-element) |
+| [0242-valid-anagram](https://github.com/rohit-ydv799/Leetcode/tree/master/0242-valid-anagram) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/rohit-ydv799/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3913-sort-vowels-by-frequency](https://github.com/rohit-ydv799/Leetcode/tree/master/3913-sort-vowels-by-frequency) |
 ## Counting
@@ -47,6 +49,7 @@
 | ------- |
 | [0142-linked-list-cycle-ii](https://github.com/rohit-ydv799/Leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0169-majority-element](https://github.com/rohit-ydv799/Leetcode/tree/master/0169-majority-element) |
+| [0242-valid-anagram](https://github.com/rohit-ydv799/Leetcode/tree/master/0242-valid-anagram) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
