@@ -50,6 +50,7 @@
 | [0142-linked-list-cycle-ii](https://github.com/rohit-ydv799/Leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0169-majority-element](https://github.com/rohit-ydv799/Leetcode/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/rohit-ydv799/Leetcode/tree/master/0242-valid-anagram) |
+| [1207-unique-number-of-occurrences](https://github.com/rohit-ydv799/Leetcode/tree/master/1207-unique-number-of-occurrences) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -68,6 +69,7 @@
 | ------- |
 | [0137-single-number-ii](https://github.com/rohit-ydv799/Leetcode/tree/master/0137-single-number-ii) |
 | [0169-majority-element](https://github.com/rohit-ydv799/Leetcode/tree/master/0169-majority-element) |
+| [1207-unique-number-of-occurrences](https://github.com/rohit-ydv799/Leetcode/tree/master/1207-unique-number-of-occurrences) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/rohit-ydv799/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Binary Search
 |  |
