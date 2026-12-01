@@ -9,11 +9,13 @@
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/rohit-ydv799/Leetcode/tree/master/0169-majority-element) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/rohit-ydv799/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3913-sort-vowels-by-frequency](https://github.com/rohit-ydv799/Leetcode/tree/master/3913-sort-vowels-by-frequency) |
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/rohit-ydv799/Leetcode/tree/master/0169-majority-element) |
 | [3913-sort-vowels-by-frequency](https://github.com/rohit-ydv799/Leetcode/tree/master/3913-sort-vowels-by-frequency) |
 ## Linked List
 |  |
@@ -44,6 +46,7 @@
 |  |
 | ------- |
 | [0142-linked-list-cycle-ii](https://github.com/rohit-ydv799/Leetcode/tree/master/0142-linked-list-cycle-ii) |
+| [0169-majority-element](https://github.com/rohit-ydv799/Leetcode/tree/master/0169-majority-element) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -61,6 +64,7 @@
 |  |
 | ------- |
 | [0137-single-number-ii](https://github.com/rohit-ydv799/Leetcode/tree/master/0137-single-number-ii) |
+| [0169-majority-element](https://github.com/rohit-ydv799/Leetcode/tree/master/0169-majority-element) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/rohit-ydv799/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Binary Search
 |  |
@@ -86,4 +90,12 @@
 |  |
 | ------- |
 | [0144-binary-tree-preorder-traversal](https://github.com/rohit-ydv799/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/rohit-ydv799/Leetcode/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/rohit-ydv799/Leetcode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
